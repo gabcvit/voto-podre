@@ -49,7 +49,7 @@ async function fetchDeputadoRedeSocial(id, attempt = 1) {
 }
 
 async function mapWithConcurrency(items, mapper, concurrency) {
-  const result = new Array(items.length)
+  const result = Array.from({ length: items.length })
   let cursor = 0
 
   async function worker() {
